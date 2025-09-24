@@ -1,0 +1,67 @@
+/****************************
+ * Part 1: Variables & Conditionals
+ ****************************/
+let userAge = 20; // Variable declaration
+
+// Conditional statement
+if (userAge >= 18) {
+    console.log("User is an adult.");
+} else {
+    console.log("User is a minor.");
+}
+
+/****************************
+ * Part 2: Custom Functions
+ ****************************/
+// Function 1: Check age and update message
+function checkAge() {
+    let age = prompt("Enter your age:");
+    if (age >= 18) {
+        document.getElementById("message").innerText = "You are an adult.";
+    } else {
+        document.getElementById("message").innerText = "You are a minor.";
+    }
+}
+
+// Function 2: Change message text
+function changeText() {
+    document.getElementById("message").innerText = "The text has been changed!";
+}
+
+/****************************
+ * Part 3: Loops
+ ****************************/
+// Loop Example 1: For loop (prints numbers 1–5)
+function showNumbers() {
+    let output = "";
+    for (let i = 1; i <= 5; i++) {
+        output += i + " ";
+    }
+    document.getElementById("output").innerText = "Numbers: " + output;
+}
+
+// Loop Example 2: While loop
+function countDown() {
+    let num = 5;
+    let result = "";
+    while (num > 0) {
+        result += num + " ";
+        num--;
+    }
+    console.log("Countdown: " + result);
+}
+
+/****************************
+ * Part 4: DOM Interactions
+ ****************************/
+// 1. Add click event to Check Age button
+document.getElementById("btnCheckAge").addEventListener("click", checkAge);
+
+// 2. Add click event to Show Numbers button
+document.getElementById("btnShowNumbers").addEventListener("click", showNumbers);
+
+// 3. Add click event to Change Text button
+document.getElementById("btnChangeText").addEventListener("click", changeText);
+
+// Call countdown loop in console
+countDown();
